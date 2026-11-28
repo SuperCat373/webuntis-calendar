@@ -1,0 +1,15 @@
+# Generated timetables (contain teacher names and rooms)
+*.ics
+
+# Browser traffic dumps (contain cookies and institution data)
+*.har
+
+# Virtual environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local helper scripts with your personal data
+generate_timetables.sh
+generate_timetables.ps1
