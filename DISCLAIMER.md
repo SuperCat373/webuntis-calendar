@@ -38,5 +38,4 @@ The script **does not send your data to any third party**: it only connects to t
 This is a general notice and **is not legal advice**. If you are unsure whether you may use this software in your situation, ask your institution or a professional.
 
 ## 8. License
-
-Before publishing the project, add a `LICENSE` file with the license of your choice (for example MIT or Apache-2.0). This notice is not a license. If you add none, **all rights are reserved** by default and nobody else may legally reuse the code.
+MIT License - Copyright (c) 2026 SuperCat373.
