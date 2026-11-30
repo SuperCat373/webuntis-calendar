@@ -1,0 +1,4 @@
+# Tested with: Python 3.13, requests 2.34 and icalendar 7.3.
+# Older minimum versions have not been verified.
+requests
+icalendar
