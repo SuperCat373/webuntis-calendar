@@ -40,8 +40,9 @@ Current status: **manual use** (you run the script and import the file yourself)
 
 ## Quick start
 
+Replace "yoursite" with your School's subdomain: for **wonderfuluniversity**.webuntis.com, take *wonderfuluniversity*.
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/SuperCat373/webuntis-calendar
 cd webuntis-calendar
 
 python3 -m venv .venv
